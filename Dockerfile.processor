@@ -1,0 +1,11 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+COPY package.json /app/
+
+RUN npm install --production
+
+COPY order-processor.js /app/
+
+CMD ["node", "order-processor.js"]

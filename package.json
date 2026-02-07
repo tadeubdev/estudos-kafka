@@ -1,0 +1,13 @@
+{
+  "name": "kafka-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Kafka producer/consumer for studies",
+  "main": "producer.js",
+  "license": "MIT",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "express": "^5.2.1",
+    "kafkajs": "^2.2.4"
+  }
+}
